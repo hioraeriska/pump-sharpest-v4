@@ -3,6 +3,7 @@
 // Schedule: a small pacer sleeve fills spare slots until the distinct-coin guardrail is safe.
 // Ignition ladder: tiny probe on a newborn coin with heavy one-way buy flow, then
 // full-cap adds only while the position is already winning by twenty percent.
+// Revised after local grading: add spacing four slots beat eight on the dev window.
 import { runBot, type OrderInput } from './vendor/makefun-bot.ts';
 
 const CFG = {
